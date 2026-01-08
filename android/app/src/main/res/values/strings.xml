@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PaluGada</string>
+    <string name="title_activity_main">PaluGada</string>
+    <string name="package_name">com.iyoa.app</string>
+    <string name="custom_url_scheme">com.iyoa.app</string>
+</resources>
